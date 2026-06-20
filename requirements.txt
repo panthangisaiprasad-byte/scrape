@@ -1,0 +1,3 @@
+anthropic
+beautifulsoup4
+markdownify
